@@ -6,4 +6,4 @@ setInterval(() => {
   rotation += 180; // sempre gira mais
 
   card.style.transform = `rotateY(${rotation}deg)`;
-}, 5000);
+}, 2500);
